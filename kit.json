@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "new-super-mario-bros-2-3ds-toolkit",
+  "name": "New Super Mario Bros. 2 Co-op Kit",
+  "system": "Nintendo 3DS",
+  "edition": "USA v1.0",
+  "mode": "2-4 players collect coins together",
+  "requirements": "New Super Mario Bros. 2 USA v1.0 ROM, Nintendo 3DS emulator or port, Node 24.10+",
+  "players": [
+    2,
+    3,
+    4
+  ],
+  "repository": "cooptheclassics/new-super-mario-bros-2-3ds-toolkit",
+  "branch": "main",
+  "version": "0.1.0",
+  "license": "0BSD",
+  "entry": "src/session.mjs"
+}
